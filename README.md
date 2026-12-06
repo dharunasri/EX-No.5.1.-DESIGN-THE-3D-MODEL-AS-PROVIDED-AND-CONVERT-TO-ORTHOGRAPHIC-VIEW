@@ -15,6 +15,8 @@ To create orthographic view of given 3D model
 
 Open Autodesk Fusion 360, create a new design, and set the units to match the reference drawing.
 
+
+
 <img width="316" height="531" alt="Screenshot 2026-10-17 223035" src="https://github.com/user-attachments/assets/70972e43-c991-4456-ba55-29aa0b33e38b" />
 
 
